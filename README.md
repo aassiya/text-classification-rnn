@@ -2,4 +2,4 @@
 
 Реализована система классификации текстов на датасете AG News с использованием собственных моделей на PyTorch. Проведено сравнение различных архитектур и способов обработки последовательностей: одно- и многослойные RNN, GRU, Bidirectional RNN, а также исследованы разные методы агрегации скрытых состояний (mean, max, last и их комбинации). Выполнены предобработка текста, построение словаря, токенизация, паддинг последовательностей и обучение моделей с анализом качества.
 
-Стек: PyTorch, torchtext/datasets (Hugging Face Datasets), NLTK, NumPy, scikit-learn, Matplotlib.
+**Стек:** PyTorch, torchtext/datasets (Hugging Face Datasets), NLTK, NumPy, scikit-learn, Matplotlib.
